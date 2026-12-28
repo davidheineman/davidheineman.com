@@ -78,6 +78,24 @@ if (togglePast) {
   });
 }
 
+// research updates toggle
+const researchToggle = document.querySelector('.research-toggle');
+if (researchToggle) {
+  const olderUpdates = document.getElementById(researchToggle.getAttribute('aria-controls'));
+  const label = researchToggle.querySelector('.research-toggle-text');
+  const arrow = researchToggle.querySelector('.past-toggle-arrow');
+
+  olderUpdates.hidden = true;
+  researchToggle.hidden = false;
+  researchToggle.addEventListener('click', () => {
+    const expanded = olderUpdates.hidden;
+    olderUpdates.hidden = !expanded;
+    researchToggle.setAttribute('aria-expanded', String(expanded));
+    label.textContent = expanded ? 'less' : 'more';
+    arrow.textContent = expanded ? '↑' : '↓';
+  });
+}
+
 // Lazy load teapot (at 50% scroll)
 (() => {
 let loaded = false;

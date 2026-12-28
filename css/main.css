@@ -93,6 +93,61 @@ a {
     text-transform: uppercase;
 }
 
+.research-help {
+    --research-help-size: 1.1rem;
+    position: relative;
+    display: inline-flex;
+    vertical-align: middle;
+    top: calc((1ex + var(--research-help-size)) / 2 - 1cap - 1pt);
+}
+
+.research-help-icon {
+    all: unset;
+    box-sizing: border-box;
+    display: grid;
+    place-items: center;
+    width: var(--research-help-size);
+    height: var(--research-help-size);
+    border: 0.75px solid #888;
+    border-radius: 50%;
+    color: #666;
+    cursor: help;
+}
+
+.research-help-icon svg {
+    transform: translateY(-0.5px);
+}
+
+.research-help-icon:focus-visible {
+    outline: 2px solid #607bff;
+    outline-offset: 2px;
+}
+
+.research-help-tooltip {
+    position: absolute;
+    z-index: 1;
+    left: 50%;
+    bottom: 100%;
+    transform: translateX(-50%);
+    visibility: hidden;
+    width: max-content;
+    padding: 0.4rem 0.7rem;
+    border-radius: 4px;
+    background: #333;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: normal;
+    text-align: center;
+    text-transform: none;
+}
+
+.research-help:hover .research-help-tooltip,
+.research-help:focus-within .research-help-tooltip {
+    visibility: visible;
+}
+
 .links a { color: #2E2D29; }
 .tech-yellow { color: #ab7c00; }
 .stanford { color: #B83A4B; }
@@ -167,14 +222,23 @@ a {
     padding-right: 15px;
 }
 
-.modal p {
-    letter-spacing: -0.02rem;
-    padding-bottom: 10px;
+.modal-inline {
     padding-top: 10px;
+    padding-bottom: 15px;
+}
+
+.modal-inline .pub {
+    margin-bottom: 0.2em;
+}
+
+.modal-top p {
+    letter-spacing: -0.02rem;
     line-height: 2.8rem;
 
     font-size: 1.15em;
     /* line-height: 2.5rem; */
+    padding-bottom: 10px;
+    padding-top: 10px;
 }
 
 .modal-green {
@@ -291,17 +355,34 @@ a {
     content: none;
 }
 
-a.past-toggle {
+.past-toggle {
     cursor: pointer;
     color: #222;
     font-family: Inter var;
     font-weight: 500;
     font-size: var(--l-font-size);
-    box-shadow: inset 0 -0.05em 0 0 #fff, inset 0 -0.35em 0 0 #c4c4c4;
 }
 
 .past-toggle-arrow {
     font-size: 0.9em;
+}
+
+.research-toggle {
+    all: unset;
+    cursor: pointer;
+}
+
+.research-toggle[hidden] {
+    display: none;
+}
+
+.research-toggle:hover .past-toggle {
+    color: #0FA0CE;
+}
+
+.research-toggle:focus-visible {
+    outline: 2px solid #607bff;
+    outline-offset: 3px;
 }
 
 .header-row {

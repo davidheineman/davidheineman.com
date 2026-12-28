@@ -33,8 +33,8 @@
             </h4>
         </div>
     </div>
-    <div class='modal modal-green'>
-        <p>🍁 <strong>This fall</strong> I'll begin first-year PhD rotations at <a class="label-stanford" href="https://nlp.stanford.edu">Stanford</a>. My research is supported by the <a class="" href="https://cra.org/csgrad4us/">NSF CS Graduate Fellowship</a>!</p>
+    <div class='modal modal-green modal-top'>
+        <p>🧤 <strong>This winter</strong> I'll continue first-year PhD rotations at <a class="label-stanford" href="https://nlp.stanford.edu">Stanford</a>, working this quarter with <a href="https://cs.stanford.edu/~pliang">Percy Liang</a>. My research is supported by the <a class="" href="https://cra.org/csgrad4us/">NSF CS Graduate Fellowship</a>!</p>
     </div>
     <div class='row links'>
         <a class='label-red' href='mailto:dhei@stanford.edu?subject=Reaching out'>email</a> 
@@ -65,7 +65,96 @@
     </div>
     <div class='section'>
         <hr>
-        <h5 class='title'>Publications & Preprints <span class='pub-toggle'>[<a id='toggle-selected' class='toggle-active' href='#'>selected</a>, <a id='toggle-all' href='#'>all</a>]</span></h5>
+        <h5 class='title'>Research Updates
+            <span class='research-help'>
+                <button type='button' class='research-help-icon' aria-label='About Research Updates' aria-describedby='research-help-tooltip'>
+                    <svg width='8' height='8' viewBox='0 0 8 8' aria-hidden='true'>
+                        <path d='M2.1 2.8a1.9 1.55 0 0 1 3.8 0C5.9 4 4 4 4 5' fill='none' stroke='currentColor' stroke-width='0.9' stroke-linecap='round'/>
+                        <circle cx='4' cy='6.75' r='0.5' fill='currentColor'/>
+                    </svg>
+                </button>
+                <span class='research-help-tooltip' id='research-help-tooltip' role='tooltip'>Informal blogs, artifacts<br>and ideas</span>
+            </span>
+        </h5>
+        <!-- <div class='modal modal-blue modal-inline'>
+            <div class='pub'>
+                <p class='pub-title'><a class='label-blue' href='https://davidheineman-staging.pages.dev'>What would a basic science of RL data look like?</a> (Jan 2027)</p>
+                <p class='author'>We use small-scale empirical experiments to build a mental model for basic properties of RL data like transfer, data reuse, and interaction with pretraining.</p>
+            </div>
+        </div> -->
+        <div class='pub'>
+            <p class='pub-title'><a class='label-red' href='https://davidheineman.github.io/in-case-you-missed-it/'>In case you missed it</a> (Dec 2026)</p>
+            <p class='author'>Notes on 568 preprints, blogs and artifacts that I found helpful in 2026, in case you missed them!</p>
+        </div>
+        <div class='pub'>
+            <p class='pub-title'><a class='label-pink' href='https://github.com/davidheineman/portal2'>Can language models design "fun" experiences?</a> (Nov 2026)</p>
+            <p class='author'>Claude can generate Portal 2 puzzle maps: the maps that Claude generate always compile, <i>but they are not fun to play</i>. How do we train and evaluate models to <i>design experiences</i>?</p>
+        </div>
+        <div class='pub'>
+            <p class='pub-title'><a class='label-purple' href='https://github.com/davidheineman/adversarial-pangram'>Fooling open-source Pangram with $40 in Tinker credits</a> (Nov 2026)</p>
+            <p class='author'>Using a simple monto-carlo sampling technique, we can generate samples from Inkling 2 Mini which fool open-source AI text detectors. We scale up this method to generate 1M DPO tokens and train Inkling to generate responses which fool the classifier, for &lt;$40 total in Tinker credits.</p>
+        </div>
+        <div class='pub'>
+            <p class='pub-title'><a class='label-blue' href='https://davidheineman.github.io/alembic'>Alembic: A WebGPU trainer for CIFAR</a> (Oct 2026)</p>
+            <p class='author'>
+                <!-- Stanford has <a href="https://deep-learning-alchemy.github.io/">a new course</a> where students predict outcomes of training runs, mostly using NanoGPT-style LMs. However, you can go even smaller!  -->
+                Alembic trains ResNets in-browser in under 3 seconds on a MacBook M2. Alembic can reproduce some large-scale phenomena (e.g. regularization in data-constrained training, exotic LR schedules) with 1,000,000x fewer FLOPs than NanoGPT. Pairs nicely with the first few <a href="https://deep-learning-alchemy.github.io/">CS 312</a> lectures.</p>
+        </div>
+        <div class='pub'>
+            <p class='pub-title'><a class='label-green' href='https://github.com/davidheineman/nano-omni'>NanoOmni: A NanoGPT speedrun for vision, text and speech</a> (Aug 2026)</p>
+            <p class='author'>Train small-scale Omni models using FineWeb, Molmo and Marin Audio data.</p>
+        </div>
+        <div class='pub'>
+            <p class='pub-title'><a class='label-yellow' href='https://huggingface.co/datasets/davidheineman/text-ppl'>text-ppl: 232 perplexity sets for pretraining evaluation</a> (July 2026)</p>
+            <p class='author'>A simple collection of 40M token PPL sets for quick-start data-centric pretraining experiments. If you like text-ppl, also check out <a href="https://huggingface.co/datasets/davidheineman/vision-ppl">vision-ppl</a>!</p>
+            <!-- https://huggingface.co/datasets/davidheineman/text-ppl-dolci-response-pool : 554 -->
+        </div>
+        <div id='research-more'>
+            <div class='pub'>
+                <p class='pub-title'><a class='label-orange' href='https://github.com/davidheineman/fast-molmobot'>6.5x speedup to an open-source robot policy</a> (Apr 2026)</p>
+                <p class='author'>Adds CUDA graph compilation, flash attention and KV-caching to speed-up MolmoBot inference. On 1 H100 this leads to 6.5x speedup.</p>
+            </div>
+            <div class='pub'>
+                <p class='pub-title'><a class='label-red' href='https://github.com/davidheineman/shapley'>Shapley values for evaluating MoE experts</a> (Feb 2025)</p>
+                <p class='author'>Evaluate the marginal contribution of MoE experts using Shapley values.</p>
+            </div>
+            <div class='pub'>
+                <p class='pub-title'><a class='label-pink' href='https://github.com/davidheineman/papergym'>PaperGym: Environments for reproducing research papers</a> (Oct 2025)</p>
+                <p class='author'>PaperGym is a set of <a href="https://github.com/davidheineman/papergym/tree/main/papers">115 RL envs</a> for reproducing empirical claims in ACL papers published 2019-2021. PaperGym uses <a href="https://github.com/davidheineman/minienv">minienv</a>, a Docker service for RL envs, and <a href="https://github.com/davidheineman/tinking">tinking</a>, a custom trainer for terminal agent training on top of Tinker.</p>
+            </div>
+            <div class='pub'>
+                <p class='pub-title'><a class='label-purple' href='https://github.com/davidheineman/berghain'>A solution to the Berghain Challenge</a> (Sept 2025)</p>
+                <p class='author'>Winning solution to the <a href="https://x.com/itsalfredw/status/1962919483011695020">Berghain challenge</a> by formulating it as a minimax problem and using online primal-dual optimization. See the <a href="https://web.archive.org/web/20260214132433/https://berghain.challenges.listenlabs.ai">leaderboard here</a>.</p>
+            </div>
+            <div class='pub'>
+                <p class='pub-title'><a class='label-blue' href='https://github.com/davidheineman/minieval'>minieval: a minimalist eval library</a> (July 2025)</p>
+                <p class='author'>minieval supports 25 language modeling benchmarks, each in &lt;200 lines of code (<a href="https://github.com/davidheineman/minieval/blob/main/minieval/tasks/mmlu.py">MMLU</a>, <a href="https://github.com/davidheineman/minieval/blob/main/minieval/tasks/hellaswag.py">HellaSwag</a>, <a href="https://github.com/davidheineman/minieval/blob/main/minieval/tasks/humaneval.py">HumanEval</a>, <a href="https://github.com/davidheineman/minieval/blob/main/minieval/tasks/minerva.py">MATH</a>, <a href="https://github.com/davidheineman/minieval/blob/main/minieval/tasks/gsm.py">GSM8k</a>, <a href="https://github.com/davidheineman/minieval/blob/main/minieval/tasks/aime.py">AIME</a>) and imports in &lt;1 second. minieval rethinks how eval libraries should be designed, and was the starting point for Ai2's <a href="https://github.com/allenai/olmo-eval">olmo-eval</a> library.</p>
+            </div>
+            <div class='pub'>
+                <p class='pub-title'><a class='label-green' href='https://github.com/davidheineman/eval-vllm'>±2% on MATH 500 by changing vLLM version</a> (July 2025)</p>
+                <p class='author'>Evaluation results are sensitive to infrastructure noise. Even with all deterministic settings enabled, simply incrementing the vLLM version can swing eval scores by 2 percentage points!</p>
+            </div>
+            <div class='pub'>
+                <p class='pub-title'><a class='label-yellow' href='https://github.com/davidheineman/traces'>traces: a simple CoT annotator</a> (Aug 2025)</p>
+                <p class='author'>traces uses frontier models to perform span-based annotations of thinking traces, which lets us understand how different open-source thinking models solve problems (active computation, managing uncertainty, generating plans, etc.)</p>
+            </div>
+            <div class='pub'>
+                <p class='pub-title'><a class='label-orange' href='https://github.com/davidheineman/jane-street-puzzles'>A dataset of Jane Street puzzles</a> (May 2025)</p>
+                <p class='author'>120 quant puzzles published 2014-2025 (<a href="https://www.janestreet.com/puzzles/current-puzzle/">example puzzle</a>). I also pulled another <a href="https://huggingface.co/datasets/davidheineman/ponder-this">324 problems</a> from IBM's <i>Ponder This</i>, dating back to 1998.</p>
+            </div>
+            <div class='pub'>
+                <p class='pub-title'><a class='label-red' href='https://github.com/davidheineman/acl-search'>ACL Search</a> (Aug 2024)</p>
+                <p class='author'>A search engine for the ACL Anthology using ColBERT</p>
+            </div>
+        </div>
+        <button class='research-toggle' type='button' aria-controls='research-more' aria-expanded='false' hidden>
+            <span class='label-black past-toggle'><span class='research-toggle-text'>more</span> <span class='past-toggle-arrow' aria-hidden='true'>&#x2193;</span></span>
+        </button>
+    </div>
+    <div class='section'>
+        <hr>
+        <h5 class='title'>Publications <span class='pub-toggle'>[<a id='toggle-selected' class='toggle-active' href='#'>selected</a>, <a id='toggle-all' href='#'>all</a>]</span></h5>
+        <!-- & Preprints -->
         <div class='pub pub-selected'>
             <p class='pub-title'><a class='label-blue' href='https://arxiv.org/abs/2610.24628'>Muse Glimmer 30B: An On-Device Agentic Model</a>  <b>[</b><a class='label-black' href='https://huggingface.co/meta-models/Muse-Glimmer-30B'>model</a>, <a class='label-black' href='https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model'>blog</a><b>]</b></p>
             <p class='author'>Muse Glimmer Team (incl. <b>David Heineman</b>)<br /> technical report, 2026</p>
@@ -87,8 +176,8 @@
             <p class='pub-title'><a class='label-ai2' href='https://arxiv.org/abs/2512.13961'>Olmo 3</a> <b>[</b><a class='label-black' href='https://allenai.org/blog/olmo3'>blog</a>, <a class='label-black' href='https://github.com/allenai/OLMo-core'>code</a>, <a class='label-black' href='https://huggingface.co/collections/allenai/olmo-3'>models</a>, <a class='label-black' href='https://huggingface.co/collections/allenai/olmo-3-pre-training'>data</a><b>]</b></p>
             <p class='author'>Olmo Team (incl. <b>David Heineman</b>)<br /> technical report, 2025</p>
         </div>
-        <div class='pub pub-all'>
-            <p class='pub-title'><a class='label-black' href='https://arxiv.org/abs/2601.11868v1'>Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces</a> <b>[</b><a class='label-black' href='https://github.com/laude-institute/terminal-bench'>code</a>, <a class='label-black' href='https://tbench.ai/leaderboard/terminal-bench/2.0'>leaderboard</a><b>]</b></p>
+        <div class='pub pub-selected'>
+            <p class='pub-title'><a class='label-black' href='https://arxiv.org/abs/2601.11868v1'>Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in CLIs</a> <b>[</b><a class='label-black' href='https://tbench.ai/leaderboard/terminal-bench/2.0'>leaderboard</a><b>]</b></p>
             <p class='author'>Mike A. Merrill*, Alexander G. Shaw*, Nicholas Carlini, Boxuan Li, Harsh Raj, Ivan Bercovich, Lin Shi, Jeong Yeon Shin, Thomas Walshe, ... <b>David Heineman</b>, ..., Jesse Hu, Christopher Michael Rytting, Ryan Marten, Yixin Wang, Alex Dimakis, Andy Konwinski, Ludwig Schmidt<br /> ICLR, 2026</p>
         </div>
         <div class='pub pub-selected'>
@@ -128,18 +217,18 @@
             <p class='author'><b>David Heineman</b>, Yao Dou, Wei Xu <br /> EMNLP Demo, 2023</p>
         </div>
         <div class='pub pub-selected'>
-            <p class='pub-title'><a class='label-red' href='https://aclanthology.org/2023.emnlp-main.211'>Edit-level Simplification Evaluation using SALSA 💃</a> <b>[</b><a class='label-black' href='https://github.com/davidheineman/salsa'>code/data</a>, <a class='label-black' href='https://huggingface.co/davidheineman/lens-salsa'>metric</a><b>]</b></p>
+            <p class='pub-title'><a class='label-red' href='https://aclanthology.org/2023.emnlp-main.211'>Edit-level Simplification Evaluation using SALSA 💃</a> <b>[</b><a class='label-black' href='https://github.com/davidheineman/salsa'>code + data</a>, <a class='label-black' href='https://huggingface.co/davidheineman/lens-salsa'>metric</a><b>]</b></p>
             <p class='author'><b>David Heineman</b>, Yao Dou, Mounica Maddela, Wei Xu <br /> EMNLP, 2023</p>
         </div>
         <div class='pub pub-all'>
-            <p class='pub-title'><a class='label-blue' href='https://aclanthology.org/2023.acl-long.905'>LENS: A Learnable Evaluation Metric for Text Simplification</a> <b>[</b><a class='label-black' href='https://github.com/Yao-Dou/LENS'>code/data</a>, <a class='label-black' href='https://huggingface.co/davidheineman/lens'>metric</a><b>]</b></p>
+            <p class='pub-title'><a class='label-blue' href='https://aclanthology.org/2023.acl-long.905'>LENS: A Learnable Evaluation Metric for Text Simplification</a> <b>[</b><a class='label-black' href='https://github.com/Yao-Dou/LENS'>code + data</a>, <a class='label-black' href='https://huggingface.co/davidheineman/lens'>metric</a><b>]</b></p>
             <p class='author'>Mounica Maddela*, Yao Dou*, <b>David Heineman</b>, Wei Xu <br /> ACL, 2023</p>
         </div>
         <p class='eq-note grey'><i>* = equal contribution</i></p>
     </div>
     <div class='section past-work'>
         <hr>
-        <h5 class='title'>Some past work</h6>
+        <h5 class='title'>Past work</h6>
         <ul class='arrows'>
             <li class='arrow'>Contributed to <a class='label-blue' href='https://huggingface.co/meta-models/Muse-Glimmer-30B'>Muse Glimmer</a>, an open-weight 30B model that runs fast on a single consumer GPU! Muse Glimmer is distilled from Muse Spark and post-trained for agent tasks like Terminal-Bench <b>[</b><a class='label-black' href='https://huggingface.co/meta-models/Muse-Glimmer-30B'>model</a>, <a class='label-black' href='https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model'>blog</a>, <a class='label-black' href='https://artificialanalysis.ai/models/muse-glimmer'>leaderboard</a><b>]</b>.</li>
             <li class='arrow'>Gave a guest lecture at <a class='label-yellow' href='https://faculty.cc.gatech.edu/~zk15/teaching/AY2026_cs7643_spring/#schedule:~:text=Guest%20Lecture%20(David%20Heineman%2C%20Ai2)%20%2D%20Pre%2DTraining'>Georgia Tech's CS 7643</a> (Deep Learning) on language model pretraining methodology, data and evaluation <b>[</b><a class='label-black' href='slides/2026-03-olmo-methods-gatech.pdf'>slides</a>, <a class='label-black' href="https://youtu.be/J8JqI6e9LVU">video</a><b>]</b>.</li>
@@ -149,7 +238,9 @@
             <li class='arrow'>Gave an invited talk at the <a class='label-red' href='https://luma.com/mkyyvypm'>Evaluating Agentic Systems social</a> at NeurIPS 2025.</li>
             <li class='arrow'>I'm trying a new system for keeping up with <a class='label-orange' href='https://davidheineman.github.io/fresh-finds'>fresh papers in our field</a> <b>[</b><a class='label-black' href='https://github.com/davidheineman/fresh-finds'>code</a><b>]</b> that updates every morning. It might be helpful for others, let me know if it is for you!</li>
             <li class='arrow'>Contributed to <a class='label-black' href='https://tbench.ai'>Terminal-Bench</a> <b>[</b><a class='label-black' href='https://tbench.ai/leaderboard'>leaderboard</a>, <a class='label-black' href='https://harborframework.com/docs/running-tbench'>docs</a><b>]</b>, a challenging benchmark for language model agents using the CLI. I believe terminal environments allow our field to study unqiue, new capabilities!</li>
-            <li class='arrow'>A few mini-projects: a <a class='label-pink' href='https://github.com/davidheineman/simple-grpo'>500 line GRPO implmenetation</a>; showing LLM benchmark scores can improve <a class='label-pink' href='https://github.com/davidheineman/eval-vllm'>+2 pts on MATH simply by changing vLLM version</a>; a <a class='label-pink' href="https://github.com/davidheineman/simple-branching">reproduction of branching factor</a>; custom PyTorch <a class='label-pink' href="https://github.com/davidheineman/fast-ffn">kernels for Fast FFNs</a>; and eval'ing LLMs on <a class='label-pink' href="https://github.com/davidheineman/jane-street-puzzles">quant puzzles</a>.</li>
+            <li class='arrow'>A few mini-projects: a <a class='label-pink' href='https://github.com/davidheineman/simple-grpo'>500 line GRPO implmenetation</a>; a <a class='label-pink' href="https://github.com/davidheineman/simple-branching">reproduction of branching factor</a>; and custom PyTorch <a class='label-pink' href="https://github.com/davidheineman/fast-ffn">kernels for Fast FFNs</a>.</li>
+            <!-- showing LLM benchmark scores can improve <a class='label-pink' href='https://github.com/davidheineman/eval-vllm'>+2 pts on MATH simply by changing vLLM version</a>; -->
+            <!-- ; and eval'ing LLMs on <a class='label-pink' href="https://github.com/davidheineman/jane-street-puzzles">quant puzzles</a> -->
             <li class='arrow'>Spent Summer '24 in the first US cohort of <a class='label-ef' href='https://www.joinef.com/'>Entrepreneurs First</a> in South Park, SF 🌉 as part of a residency program. I briefly worked on a few ideas with RL for tool use, before moving to Ai2.</li>
             <li class='arrow'>Wrote a <a class='label-blue' href='https://github.com/davidheineman/cube-search'>LLM-based Rubiks cube solver</a> as a demonstration of explore/exploit behavior for reasoning (🏆 2nd place at <a href="https://agihouse.ai">AGI House</a> open source hackathon) <b>[</b><a class='label-black' href='https://x.com/AlexReibman/status/1807641908237488245'>tweet</a><b>]</b>.</li>
             <!-- https://x.com/nebiusai/status/1812369509229162716 -->
@@ -190,17 +281,17 @@
                 <p><a class='label-blue' href='https://kieranhealy.org/files/papers/fuck-nuance.pdf'>Kieran Healy</a></p>
                 <!-- , <a class='label-yellow' href='https://cube20.org'>Cube 20</a> -->
                 <!-- <p><a class='label-red' href='https://siboehm.com/articles/22/CUDA-MMM'>Siboehm</a></p> -->
-                 <!-- <a class='label-red' href='https://aclanthology.org/2020.emnlp-main.703.pdf'>Bisk et al.</a>, -->
+                 <!-- <a class='label-red' href='https://aclanthology.org/2020.emnlp-main.703.pdf'>Bisk+</a>, -->
                 <p><a class='label-green' href='https://aclanthology.org/J10-4001.pdf'>Mark Liberman</a></p>
                 <br>
             </div>
             <div class='three columns'>
                 <p style='color: #fff'><strong>...</strong></p>
                 <br>
-                <!-- <p><a class='label-orange' href='https://genlaw.org/explainers/talkin.html'>Katherine Lee et al.</a></p> -->
+                <!-- <p><a class='label-orange' href='https://genlaw.org/explainers/talkin.html'>Katherine Lee+</a></p> -->
                 <p><a class='label-orange' href='https://web.mit.edu/phillipi/www/writing/PhD-in-age-of-AI.html'>Phillip Isola</a></p>
-                <p><a class='label-linkedin' href='https://insidehighered.com/sites/default/files/2023-07/ejmr_paper_nber(1).pdf'>Florian Ederer et al.</a></p>
-                <p><a class='label-yellow' href='https://www.aeaweb.org/articles?id=10.1257/aer.20180338'>Nicholas Bloom et al.</a></p>
+                <p><a class='label-linkedin' href='https://insidehighered.com/sites/default/files/2023-07/ejmr_paper_nber(1).pdf'>Florian Ederer+</a></p>
+                <p><a class='label-yellow' href='https://www.aeaweb.org/articles?id=10.1257/aer.20180338'>Nicholas Bloom+</a></p>
                 <p><a class='label-purple' href='https://home.ttic.edu/~kgimpel/etc/phd-advice.pdf'>Kevin Gimpel</a></p>
                 <!-- <a class='label-green' href='https://danluu.com/butler-lampson-1999'>Dan Luu</a>,  -->
                 <p><a class='label-red' href='http://linyun.info/phd-grinding.pdf'>Philip Guo</a></p>
@@ -236,8 +327,8 @@
                 <br>
                 <p><a class='label-purple' href='https://erikdemaine.org/theses/bhearn.pdf'>Games, Puzzles, and Computation</a> by Erik Demaine</p>
                 <p><a class='label-red' href='https://amazon.com/Corrections-Novel-Jonathan-Franzen/dp/0312421273'>The Corrections</a> by Jonathan Franzen</p>
-                <p><a class='label-blue' href='https://www.amazon.com/Naked-Statistics-Stripping-Dread-Data/dp/039334777X'>Naked Statistics</a> by Charles Wheelan</p>
-                <p><a class='label-green' href='https://amazon.com/Society-Must-Be-Defended-1975-1976/dp/0312422660'>Society Must be Defended</a> by Michel Foucault</p>
+                <p><a class='label-blue' href='https://amazon.com/Naked-Statistics-Stripping-Dread-Data/dp/039334777X'>Naked Statistics</a> by Charles Wheelan</p>
+                <p><a class='label-green' href='https://amazon.com/dp/0802130208'>A Confederacy of Dunces</a> by John Kennedy Toole</p>
                 <p><a class='label-geb' href='https://amazon.com/Oblivion-Stories-David-Foster-Wallace/dp/0316010766'>Oblivion</a> by David Foster Wallace</p>
                 <br>
             </div>
@@ -255,7 +346,7 @@
             <div class='eight columns'>
                 <p style="margin-top: 10px">
                     David Heineman<br>
-                    Last updated October 2026 
+                    Last updated December 2026 
                     <b>[</b><a class='label-black' href='https://github.com/davidheineman/davidheineman.com'>view source</a><b>]</b>
                     <br><br>
                 </p>
