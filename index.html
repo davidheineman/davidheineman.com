@@ -94,12 +94,14 @@
             <p class='pub-title'><a class='label-purple' href='https://github.com/davidheineman/adversarial-pangram'>Fooling open-source Pangram with $40 in Tinker credits</a> (Nov 2026)</p>
             <p class='author'>Using a simple monto-carlo sampling technique, we can generate samples from Inkling 2 Mini which fool open-source AI text detectors. We scale up this method to generate 1M DPO tokens and train Inkling to generate responses which fool the classifier, for &lt;$40 total in Tinker credits.</p>
         </div>
+        <div id='research-more'>
         <div class='pub'>
             <p class='pub-title'><a class='label-blue' href='https://davidheineman.github.io/alembic'>Alembic: A WebGPU trainer for CIFAR</a> (Oct 2026)</p>
             <p class='author'>
                 <!-- Stanford has <a href="https://deep-learning-alchemy.github.io/">a new course</a> where students predict outcomes of training runs, mostly using NanoGPT-style LMs. However, you can go even smaller!  -->
                 Alembic trains ResNets in-browser in under 3 seconds on a MacBook M2. Alembic can reproduce some large-scale phenomena (e.g. regularization in data-constrained training, exotic LR schedules) with 1,000,000x fewer FLOPs than NanoGPT. Pairs nicely with the first few <a href="https://deep-learning-alchemy.github.io/">CS 312</a> lectures.</p>
         </div>
+        
         <div class='pub'>
             <p class='pub-title'><a class='label-green' href='https://github.com/davidheineman/nano-omni'>NanoOmni: A NanoGPT speedrun for vision, text and speech</a> (Aug 2026)</p>
             <p class='author'>Train small-scale Omni models using FineWeb, Molmo and Marin Audio data.</p>
@@ -109,7 +111,7 @@
             <p class='author'>A simple collection of 40M token PPL sets for quick-start data-centric pretraining experiments. If you like text-ppl, also check out <a href="https://huggingface.co/datasets/davidheineman/vision-ppl">vision-ppl</a>!</p>
             <!-- https://huggingface.co/datasets/davidheineman/text-ppl-dolci-response-pool : 554 -->
         </div>
-        <div id='research-more'>
+        
             <div class='pub'>
                 <p class='pub-title'><a class='label-orange' href='https://github.com/davidheineman/fast-molmobot'>6.5x speedup to an open-source robot policy</a> (Apr 2026)</p>
                 <p class='author'>Adds CUDA graph compilation, flash attention and KV-caching to speed-up MolmoBot inference. On 1 H100 this leads to 6.5x speedup.</p>
@@ -135,7 +137,7 @@
                 <p class='author'>Evaluation results are sensitive to infrastructure noise. Even with all deterministic settings enabled, simply incrementing the vLLM version can swing eval scores by 2 percentage points!</p>
             </div>
             <div class='pub'>
-                <p class='pub-title'><a class='label-yellow' href='https://github.com/davidheineman/traces'>traces: a simple CoT annotator</a> (Aug 2025)</p>
+                <p class='pub-title'><a class='label-yellow' href='https://github.com/davidheineman/traces'>traces: a simple CoT annotator</a> (June 2025)</p>
                 <p class='author'>traces uses frontier models to perform span-based annotations of thinking traces, which lets us understand how different open-source thinking models solve problems (active computation, managing uncertainty, generating plans, etc.)</p>
             </div>
             <div class='pub'>
