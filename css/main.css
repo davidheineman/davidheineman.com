@@ -115,7 +115,7 @@ a {
 }
 
 .research-help-icon svg {
-    transform: translateY(-0.5px) translateX(0.5px);
+    transform: translateY(-0.5px) translateX(-0.5px);
 }
 
 .research-help-icon:focus-visible {
