@@ -86,48 +86,49 @@
             <p class='pub-title'><a class='label-red' href='https://davidheineman.github.io/in-case-you-missed-it/'>In Case You Missed It</a> (Dec 2026)</p>
             <p class='author'>Notes on 568 preprints, blogs and artifacts that I found helpful in 2026, in case you missed them!</p>
         </div>
-        <div class='pub'>
+        <!-- <div class='pub'>
             <p class='pub-title'><a class='label-pink' href='https://github.com/davidheineman/portal2'>Can language models design "fun" experiences?</a> (Nov 2026)</p>
             <p class='author'>Claude can generate Portal 2 puzzle maps: the maps that Claude generate always compile, <i>but they are not fun to play</i>. How do we train and evaluate models to <i>design experiences</i>?</p>
         </div>
         <div class='pub'>
             <p class='pub-title'><a class='label-purple' href='https://github.com/davidheineman/adversarial-pangram'>Fooling open-source Pangram with $40 in Tinker credits</a> (Nov 2026)</p>
             <p class='author'>Using a simple monto-carlo sampling technique, we can generate samples from Inkling 2 Mini which fool open-source AI text detectors. We scale up this method to generate 1M DPO tokens and train Inkling to generate responses which fool the classifier, for &lt;$40 total in Tinker credits.</p>
-        </div>
-        <div id='research-more'>
+        </div> -->
+        
         <div class='pub'>
-            <p class='pub-title'><a class='label-blue' href='https://davidheineman.github.io/alembic'>Alembic: A WebGPU trainer for CIFAR</a> (Oct 2026)</p>
+            <!-- label-blue -->
+            <p class='pub-title'><a class='label-orange' href='https://davidheineman.github.io/alembic'>Alembic: A WebGPU trainer for CIFAR</a> (Oct 2026)</p>
             <p class='author'>
                 <!-- Stanford has <a href="https://deep-learning-alchemy.github.io/">a new course</a> where students predict outcomes of training runs, mostly using NanoGPT-style LMs. However, you can go even smaller!  -->
                 Alembic trains ResNets in-browser in under 3 seconds on a MacBook M2. Alembic can reproduce some large-scale phenomena (e.g. regularization in data-constrained training, exotic LR schedules) with 1,000,000x fewer FLOPs than NanoGPT. Pairs nicely with the first few <a href="https://deep-learning-alchemy.github.io/">CS 312</a> lectures.</p>
         </div>
         
-        <div class='pub'>
+        <!-- <div class='pub'>
             <p class='pub-title'><a class='label-green' href='https://github.com/davidheineman/nano-omni'>NanoOmni: A NanoGPT speedrun for vision, text and speech</a> (Aug 2026)</p>
             <p class='author'>Train small-scale Omni models using FineWeb, Molmo and Marin Audio data.</p>
         </div>
         <div class='pub'>
             <p class='pub-title'><a class='label-yellow' href='https://huggingface.co/datasets/davidheineman/text-ppl'>text-ppl: 232 perplexity sets for pretraining evaluation</a> (July 2026)</p>
             <p class='author'>A simple collection of 40M token PPL sets for quick-start data-centric pretraining experiments. If you like text-ppl, also check out <a href="https://huggingface.co/datasets/davidheineman/vision-ppl">vision-ppl</a>!</p>
-            <!-- https://huggingface.co/datasets/davidheineman/text-ppl-dolci-response-pool : 554 -->
-        </div>
+        </div> -->
         
-            <div class='pub'>
+            <!-- <div class='pub'>
                 <p class='pub-title'><a class='label-orange' href='https://github.com/davidheineman/fast-molmobot'>6.5x speedup to an open-source robot policy</a> (Apr 2026)</p>
                 <p class='author'>Adds CUDA graph compilation, flash attention and KV-caching to speed-up MolmoBot inference. On 1 H100 this leads to 6.5x speedup.</p>
             </div>
             <div class='pub'>
                 <p class='pub-title'><a class='label-red' href='https://github.com/davidheineman/shapley'>Shapley values for evaluating MoE experts</a> (Feb 2025)</p>
                 <p class='author'>Evaluate the marginal contribution of MoE experts using Shapley values.</p>
-            </div>
+            </div> -->
             <div class='pub'>
                 <p class='pub-title'><a class='label-pink' href='https://github.com/davidheineman/papergym'>PaperGym: Environments for reproducing research papers</a> (Oct 2025)</p>
-                <p class='author'>PaperGym is a set of <a href="https://github.com/davidheineman/papergym/tree/main/papers">115 RL envs</a> for reproducing empirical claims in ACL papers published 2019-2021. PaperGym uses <a href="https://github.com/davidheineman/minienv">minienv</a>, a Docker service for RL envs, and <a href="https://github.com/davidheineman/tinking">tinking</a>, a custom trainer for terminal agent training on top of Tinker.</p>
+                <p class='author'>PaperGym is a set of <a href="https://github.com/davidheineman/papergym/tree/main/papers">115 RL envs</a> for reproducing empirical claims in ACL papers published 2019-2021. PaperGym uses <a href="https://github.com/davidheineman/minienv">minienv</a>, a Docker service for RL envs, and <a href="https://github.com/davidheineman/tinking">tinking</a>, a custom trainer for terminal agent training built on top of Tinker.</p>
             </div>
             <div class='pub'>
                 <p class='pub-title'><a class='label-purple' href='https://github.com/davidheineman/berghain'>A solution to the Berghain Challenge</a> (Sept 2025)</p>
                 <p class='author'>Winning solution to the <a href="https://x.com/itsalfredw/status/1962919483011695020">Berghain challenge</a> by formulating it as a minimax problem and using online primal-dual optimization. See the <a href="https://web.archive.org/web/20260214132433/https://berghain.challenges.listenlabs.ai">leaderboard here</a>.</p>
             </div>
+            <div id='research-more'>
             <div class='pub'>
                 <p class='pub-title'><a class='label-blue' href='https://github.com/davidheineman/minieval'>minieval: a minimalist eval library</a> (July 2025)</p>
                 <p class='author'>minieval supports 25 language modeling benchmarks, each in &lt;200 lines of code (<a href="https://github.com/davidheineman/minieval/blob/main/minieval/tasks/mmlu.py">MMLU</a>, <a href="https://github.com/davidheineman/minieval/blob/main/minieval/tasks/hellaswag.py">HellaSwag</a>, <a href="https://github.com/davidheineman/minieval/blob/main/minieval/tasks/humaneval.py">HumanEval</a>, <a href="https://github.com/davidheineman/minieval/blob/main/minieval/tasks/minerva.py">MATH</a>, <a href="https://github.com/davidheineman/minieval/blob/main/minieval/tasks/gsm.py">GSM8k</a>, <a href="https://github.com/davidheineman/minieval/blob/main/minieval/tasks/aime.py">AIME</a>) and imports in &lt;1 second. minieval rethinks how eval libraries should be designed, and was the starting point for Ai2's <a href="https://github.com/allenai/olmo-eval">olmo-eval</a> library.</p>
